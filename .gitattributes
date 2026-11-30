@@ -2,3 +2,4 @@
 * text=auto
 gamedata/levels/gz_darkvalley/level.geom filter=lfs diff=lfs merge=lfs -text
 gamedata/levels/gz_promzone/level.geom filter=lfs diff=lfs merge=lfs -text
+gamedata/levels/gz_yantar/level.geom filter=lfs diff=lfs merge=lfs -text
