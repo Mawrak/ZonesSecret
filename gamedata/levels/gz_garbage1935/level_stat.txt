@@ -1,0 +1,5 @@
+Map size X x Z:            [1127 x 1588]
+Max static vertex per m^2: 5885
+Total static vertices:     894735
+Max mu vertex per m^2:     1804
+Total mu vertices:         5193150
