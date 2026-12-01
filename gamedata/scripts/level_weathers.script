@@ -7,6 +7,13 @@ function WeatherManager:__init()
 end
 
 function WeatherManager:reset()
+	self:reset_2()
+    
+    
+	self:select_weather(true)
+end
+
+function WeatherManager:reset_2()
 	--printf					("WeatherManager:WeatherManager():Reset()")
 	-- Загрузить кондлист с погодой.
 	local ini = ini_file("game.ltx")
@@ -18,20 +25,47 @@ function WeatherManager:reset()
 	else
 		printf("LEVEL POSTPROCESS: level: [%s], postprocess: [none]", level.name())
 		level.remove_pp_effector(999)
-	end	
-
-	if weather == "default" then
-		-- сетим дефолтовую погоду
-		self.weather_list = xr_logic.parse_condlist(db.actor, level.name(), "weather", "default")
+	end
+    
+    if weather == "default" then
+		local day = level.get_time_days()
+        local day_check = getWeatherDay(day)
+                
+        if day_check == 1 then
+            self.weather_list = xr_logic.parse_condlist(db.actor, level.name(), "weather", "dry") --GOOD NIGHT COLORS FOR R1
+        elseif day_check == 2 then
+            self.weather_list = xr_logic.parse_condlist(db.actor, level.name(), "weather", "clear_alt")
+        elseif day_check == 3 then
+            self.weather_list = xr_logic.parse_condlist(db.actor, level.name(), "weather", "cloudy")
+        elseif day_check == 4 then
+            self.weather_list = xr_logic.parse_condlist(db.actor, level.name(), "weather", "foggy")
+        elseif day_check == 5 then
+            self.weather_list = xr_logic.parse_condlist(db.actor, level.name(), "weather", "default")
+        elseif day_check == 6 then
+            self.weather_list = xr_logic.parse_condlist(db.actor, level.name(), "weather", "rainy")
+        elseif day_check == 7 then
+            self.weather_list = xr_logic.parse_condlist(db.actor, level.name(), "weather", "beta")
+        elseif day_check == 8 then
+            self.weather_list = xr_logic.parse_condlist(db.actor, level.name(), "weather", "grey") --MAYBE GOOD NIGHT COLORS FOR R1
+        elseif day_check == 9 then
+            self.weather_list = xr_logic.parse_condlist(db.actor, level.name(), "weather", "clear")
+        end
+        
 	else		
 		self.weather_list = xr_logic.parse_condlist(db.actor, level.name(), "weather", weather)
 	end	
-	self:select_weather(true)
+
+end
+
+
+function getWeatherDay(day)
+    return ((day - 1) % 9) + 1
 end
 
 function WeatherManager:select_weather(now)
 	self.weather_change_day = level.get_time_days()
 	self.update_level = level.name()
+    self:reset_2()
 	local weather = xr_logic.pick_section_from_condlist(db.actor, db.actor, self.weather_list)
 	printf("WEATHER: '%s' now '%s'", weather, tostring(now))
 	level.set_weather(weather,now);

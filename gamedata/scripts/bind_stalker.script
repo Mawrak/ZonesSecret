@@ -184,6 +184,34 @@ function actor_binder:net_spawn(data)
     
     get_console():execute("sv_setweather indoor")
     
+    get_console():execute("r2_sun_lumscale 1")
+    get_console():execute("r2_sun_lumscale_hemi 1")
+    get_console():execute("r2_sun_lumscale_amb 0.3")
+    get_console():execute("amb 1")
+    
+    if get_console():get_string('renderer') == "renderer_r1" then
+        get_console():execute("amb 0.5")
+    end
+    
+    if level.name() == "gz_agroprom_underground" or level.name() == "gz_labx15" then
+        
+        if get_console():get_string('renderer') == "renderer_r2" then
+            get_console():execute("r2_sun_lumscale 0")
+        end
+    end
+    
+    
+	
+    
+    
+    get_console():execute("sun 1")
+    
+    if level.name() == "gz_yantar" then
+        
+        get_console():execute("sun 0.3")
+    
+    end
+    
     add_lchanger_location()
     
 	return true
