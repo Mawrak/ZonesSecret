@@ -1,4 +1,4 @@
-# ZonesSecret
+# Strelok's Story: Secret of the Zone - Classic Edition
 
 Port of Strelok's Story: Secret of the Zone to SoC engine.
 
