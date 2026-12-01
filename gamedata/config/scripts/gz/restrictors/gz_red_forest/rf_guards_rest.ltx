@@ -2,7 +2,7 @@
 active = sr_idle
 
 [sr_idle]
-on_actor_inside = {-kill_scien_done} %+rf_lead_scien_blockp_start +rf_ld_blockp_threat =disable_ui% sr_idle1
+on_actor_inside = {-kill_scien_done +agr_scien_del} %+rf_lead_scien_blockp_start +rf_ld_blockp_threat =disable_ui% sr_idle1
 
 [sr_idle1]
 on_info = {+rf_ld_blockp_ph1_end} sr_idle2
