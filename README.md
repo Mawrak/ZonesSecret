@@ -9,7 +9,7 @@ This is complete remaster of the original mod, featuring:
 * changed story to solve plotholes
 * improving balance, less hardcore, more fair
 * unnecessary and broken CoP features were cut from the mod
-* Fixed level geometry errors
+* fixed level geometry errors
 * old SOC-styled graphics
 * restored r1 and r2a renderers
 * full English translation on release
