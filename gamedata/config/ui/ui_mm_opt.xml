@@ -175,6 +175,13 @@
 		<track_detail_density x="194" y="0" width="245" height="21" invert="1" step="0.02">
 			<options_item entry="r__detail_density" group="mm_opt_video_adv"/>
 		</track_detail_density>
+        
+        <cap_r2_bump x="20" y="0" width="143" height="21">
+			<text font="letterica16" r="215" g="195" b="170">ui_mm_r2_bump</text>
+		</cap_r2_bump>
+		<check_r2_bump x="194" y="0" width="30" height="21">
+			<options_item entry="bump" group="mm_opt_video"/>
+		</check_r2_bump>
 
 		<cap_texture_lod x="20" y="0" width="143" height="21" >
 			<text font="letterica16" r="215" g="195" b="170">ui_mm_texture_quality</text>
