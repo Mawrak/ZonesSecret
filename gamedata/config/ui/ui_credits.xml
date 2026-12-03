@@ -78,15 +78,19 @@
 			<text align="c" font="graffiti50" color="red">Classic Edition</text>
 		</auto_static>
 		
-		<auto_static start_time="24" length_sec="8" x="185" y="210" width="500" height="40" light_anim="credits_head" la_cyclic="0" la_texture="0" la_alpha="1">
+		<auto_static start_time="23" length_sec="9" x="185" y="210" width="500" height="40" light_anim="credits_head" la_cyclic="0" la_texture="0" la_alpha="1">
 			<text align="c" font="graffiti32">Mawrak</text>
 		</auto_static>
-		<auto_static start_time="26" length_sec="6" x="185" y="250" width="500" height="40" light_anim="credits_head" la_cyclic="0" la_texture="0" la_alpha="1">
+		<auto_static start_time="25" length_sec="7" x="185" y="250" width="500" height="40" light_anim="credits_head" la_cyclic="0" la_texture="0" la_alpha="1">
 			<text align="c" font="graffiti32">gz_new_teplov</text>
 		</auto_static>
-		<auto_static start_time="28" length_sec="4" x="185" y="290" width="500" height="40" light_anim="credits_head" la_cyclic="0" la_texture="0" la_alpha="1">
+		<auto_static start_time="27" length_sec="5" x="185" y="290" width="500" height="40" light_anim="credits_head" la_cyclic="0" la_texture="0" la_alpha="1">
 			<text align="c" font="graffiti32">BeeRsek</text>
+		</auto_static>   
+        <auto_static start_time="29" length_sec="3" x="185" y="330" width="500" height="40" light_anim="credits_head" la_cyclic="0" la_texture="0" la_alpha="1">
+			<text align="c" font="graffiti32">credits_locations_RicoNRT</text>
 		</auto_static>
+        
         
 
         
