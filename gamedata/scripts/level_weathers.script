@@ -40,9 +40,9 @@ function WeatherManager:reset_2()
         elseif day_check == 4 then
             self.weather_list = xr_logic.parse_condlist(db.actor, level.name(), "weather", "foggy")
         elseif day_check == 5 then
-            self.weather_list = xr_logic.parse_condlist(db.actor, level.name(), "weather", "default")
-        elseif day_check == 6 then
             self.weather_list = xr_logic.parse_condlist(db.actor, level.name(), "weather", "rainy")
+        elseif day_check == 6 then
+            self.weather_list = xr_logic.parse_condlist(db.actor, level.name(), "weather", "default")
         elseif day_check == 7 then
             self.weather_list = xr_logic.parse_condlist(db.actor, level.name(), "weather", "beta")
         elseif day_check == 8 then
