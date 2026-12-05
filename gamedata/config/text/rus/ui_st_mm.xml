@@ -43,13 +43,13 @@
 		<text>дождь</text>
 	</string>
     <string id="renderer_r1">
-		<text>Статическое освещение</text>
+		<text>r1 (Статика)</text>
 	</string>
 	<string id="renderer_r2a">
-		<text>Динамическое освещение объектов</text>
+		<text>r2a (Динамика)</text>
 	</string>
 	<string id="renderer_r2">
-		<text>Полное динамическое освещение</text>
+		<text>r2 (Полная динамика)</text>
 	</string>
 	<string id="renderer_r2_5">
 		<text>Ул. Полное динамическое освещение</text>
