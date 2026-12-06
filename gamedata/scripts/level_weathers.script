@@ -34,7 +34,7 @@ function WeatherManager:reset_2()
         if day_check == 1 then
             self.weather_list = xr_logic.parse_condlist(db.actor, level.name(), "weather", "dry") --GOOD NIGHT COLORS FOR R1
         elseif day_check == 2 then
-            self.weather_list = xr_logic.parse_condlist(db.actor, level.name(), "weather", "clear_alt")
+            self.weather_list = xr_logic.parse_condlist(db.actor, level.name(), "weather", "clear")
         elseif day_check == 3 then
             self.weather_list = xr_logic.parse_condlist(db.actor, level.name(), "weather", "cloudy")
         elseif day_check == 4 then
@@ -48,7 +48,7 @@ function WeatherManager:reset_2()
         elseif day_check == 8 then
             self.weather_list = xr_logic.parse_condlist(db.actor, level.name(), "weather", "grey") --MAYBE GOOD NIGHT COLORS FOR R1
         elseif day_check == 9 then
-            self.weather_list = xr_logic.parse_condlist(db.actor, level.name(), "weather", "clear")
+            self.weather_list = xr_logic.parse_condlist(db.actor, level.name(), "weather", "clear_alt")
         end
         
 	else		
