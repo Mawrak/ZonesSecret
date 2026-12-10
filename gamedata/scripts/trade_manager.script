@@ -77,7 +77,11 @@ function update(npc)
 		npc:buy_supplies(tt.config, str)
 		tt.current_buy_supplies = str
 		tt.resuply_time = time_global() + 24*3600000
-	end	
+	end
+	if (npc:object("invulnerable") == nil) then
+		alife():create("invulnerable", npc:position(), npc:level_vertex_id(), npc:game_vertex_id(), npc:id())
+		--news_manager.send_tip(db.actor, "sus", 0, "trader", 5000)
+	end
 end
 
 
