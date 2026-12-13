@@ -1,5 +1,23 @@
 <?xml version='1.0' encoding="windows-1251"?>
 <game_information_portions>
+
+    
+    
+    <info_portion id="map_spot_90000"></info_portion>
+    <info_portion id="map_spot_90111"></info_portion>
+    <info_portion id="map_spot_90002"></info_portion>
+    <info_portion id="map_spot_90004"></info_portion>
+    <info_portion id="map_spot_90005"></info_portion>
+    <info_portion id="map_spot_84001"></info_portion>
+    <info_portion id="map_spot_84002"></info_portion>
+    <info_portion id="map_spot_84003"></info_portion>
+    <info_portion id="map_spot_12000"></info_portion>
+    <info_portion id="map_spot_12001"></info_portion>
+    <info_portion id="map_spot_12002"></info_portion>
+
+    
+
+
     <info_portion id="gz_ds_hack"></info_portion>
     <info_portion id="saved_all"></info_portion>
     <info_portion id="gz_ds_into_end"></info_portion>

@@ -696,6 +696,72 @@ function add_lchanger_location()
 		if obj then
 			level.map_add_object_spot(obj.id, "level_changer", "ToYantar")
 		end
+        
+        
+        
+        
+        
+        
+        
+        
+        local obj = sim:story_object(90000)
+		if obj and has_alife_info("map_spot_90000") then
+			level.map_add_object_spot(obj.id, "crlc_big", "map_spot_90000")
+		end
+        local obj = sim:story_object(90111)
+		if obj and has_alife_info("map_spot_90111") then
+			level.map_add_object_spot(obj.id, "crlc_big", "map_spot_90111")
+		end
+        local obj = sim:story_object(90002)
+		if obj and has_alife_info("map_spot_90002") then
+			level.map_add_object_spot(obj.id, "crlc_big", "map_spot_90002")
+		end
+        local obj = sim:story_object(90004)
+		if obj and has_alife_info("map_spot_90004") then
+			level.map_add_object_spot(obj.id, "crlc_big", "map_spot_90004")
+		end
+        local obj = sim:story_object(90005)
+		if obj and has_alife_info("map_spot_90005") then
+			level.map_add_object_spot(obj.id, "crlc_big", "map_spot_90005")
+		end
+        local obj = sim:story_object(84001)
+		if obj and has_alife_info("map_spot_84001") then
+			level.map_add_object_spot(obj.id, "crlc_big", "map_spot_84001")
+		end
+        local obj = sim:story_object(84002)
+		if obj and has_alife_info("map_spot_84002") then
+			level.map_add_object_spot(obj.id, "crlc_big", "map_spot_84002")
+		end
+        local obj = sim:story_object(84003)
+		if obj and has_alife_info("map_spot_84003") then
+			level.map_add_object_spot(obj.id, "crlc_big", "map_spot_84003")
+		end
+        local obj = sim:story_object(12000)
+		if obj and has_alife_info("map_spot_12000") then
+			level.map_add_object_spot(obj.id, "crlc_big", "map_spot_12000")
+		end
+        local obj = sim:story_object(12001)
+		if obj and has_alife_info("map_spot_12001") then
+			level.map_add_object_spot(obj.id, "crlc_big", "map_spot_12001")
+		end
+        local obj = sim:story_object(12002)
+		if obj and has_alife_info("map_spot_12002") then
+			level.map_add_object_spot(obj.id, "crlc_big", "map_spot_12002")
+		end
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
 
 
 	end
