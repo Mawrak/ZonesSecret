@@ -189,6 +189,13 @@ function actor_binder:net_spawn(data)
     get_console():execute("r2_sun_lumscale_amb 0.3")
     get_console():execute("amb 1")
     
+    
+    --get_console():execute("r2_sun_focus off")
+    --get_console():execute("r2_sun_near 25")
+    --get_console():execute("r2_sun_tsm off")
+    --get_console():execute("r2_tonemap on")
+    --get_console():execute("r2_tonemap_adaptation 1.0")
+    
     if get_console():get_string('renderer') == "renderer_r1" then
         get_console():execute("amb 0.5")
     end
