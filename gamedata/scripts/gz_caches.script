@@ -241,7 +241,8 @@ function gz_caches_map_1()
  local sim = alife()
  local obj = sim:story_object(90000)
   if obj then
-   level.map_add_object_spot(obj.id, "crlc_big", "Тайник Охотника")
+   level.map_add_object_spot(obj.id, "crlc_big", "map_spot_90000")
+   db.actor:give_info_portion("map_spot_90000")
   end
 end
 function gz_caches_map_1_dell()
@@ -249,6 +250,7 @@ function gz_caches_map_1_dell()
  local obj = sim:story_object(90000)
   if obj then
    level.map_remove_object_spot(obj.id, "crlc_big");
+   db.actor:disable_info_portion("map_spot_90000")
   end
 end
  --//Тайник Локи
@@ -256,7 +258,8 @@ function gz_caches_map_2()
  local sim = alife()
 	local obj = sim:story_object(90111)
   if obj then
-   level.map_add_object_spot(obj.id, "crlc_big", "Тайник Локи")
+   level.map_add_object_spot(obj.id, "crlc_big", "map_spot_90111")
+   db.actor:give_info_portion("map_spot_90111")
   end
 end
 function gz_caches_map_2_dell()
@@ -264,6 +267,7 @@ function gz_caches_map_2_dell()
  local obj = sim:story_object(90111)
   if obj then
    level.map_remove_object_spot(obj.id, "crlc_big");
+   db.actor:disable_info_portion("map_spot_90111")
   end
 end
 --//Тайник Горбатого
@@ -271,7 +275,8 @@ function gz_caches_map_3()
  local sim = alife()
  local obj = sim:story_object(90002)
   if obj then
-   level.map_add_object_spot(obj.id, "crlc_big", "Тайник Горбатого")
+   level.map_add_object_spot(obj.id, "crlc_big", "map_spot_90002")
+   db.actor:give_info_portion("map_spot_90002")
   end
 end
 function gz_caches_map_3_dell()
@@ -279,6 +284,7 @@ function gz_caches_map_3_dell()
  local obj = sim:story_object(90002)
   if obj then
    level.map_remove_object_spot(obj.id, "crlc_big");
+   db.actor:disable_info_portion("map_spot_90002")
   end
 end
 --//Тайник Отшельника
@@ -286,7 +292,8 @@ function gz_caches_map_5()
  local sim = alife()
  local obj = sim:story_object(90004)
   if obj then
-   level.map_add_object_spot(obj.id, "crlc_big", "Тайник Отшельника")
+   level.map_add_object_spot(obj.id, "crlc_big", "map_spot_90004")
+   db.actor:give_info_portion("map_spot_90004")
   end
 end
 function gz_caches_map_5_dell()
@@ -294,6 +301,7 @@ function gz_caches_map_5_dell()
  local obj = sim:story_object(90004)
   if obj then
    level.map_remove_object_spot(obj.id, "crlc_big");
+   db.actor:disable_info_portion("map_spot_90004")
   end
 end
 --//Тайник Бормана
@@ -301,7 +309,8 @@ function gz_caches_map_6()
  local sim = alife()
  local obj = sim:story_object(90005)
   if obj then
-   level.map_add_object_spot(obj.id, "crlc_big", "Тайник Бормана")
+   level.map_add_object_spot(obj.id, "crlc_big", "map_spot_90005")
+   db.actor:give_info_portion("map_spot_90005")
   end
 end
 function gz_caches_map_6_dell()
@@ -309,6 +318,7 @@ function gz_caches_map_6_dell()
  local obj = sim:story_object(90005)
   if obj then
    level.map_remove_object_spot(obj.id, "crlc_big");
+   db.actor:disable_info_portion("map_spot_90005")
   end
 end
 --//Метки на тайники копателя
@@ -316,7 +326,8 @@ function gz_map_gar_dig_1()
  local sim = alife()
  local obj = sim:story_object(84001)
   if obj then
-   level.map_add_object_spot(obj.id, "crlc_big", "возможное место тайника Копателя")
+   level.map_add_object_spot(obj.id, "crlc_big", "map_spot_84001")
+   db.actor:give_info_portion("map_spot_84001")
   end
 end
 function gz_map_gar_dig_1_dell()
@@ -324,13 +335,15 @@ function gz_map_gar_dig_1_dell()
  local obj = sim:story_object(84001)
   if obj then
    level.map_remove_object_spot(obj.id, "crlc_big");
+   db.actor:disable_info_portion("map_spot_84001")
   end
 end
 function gz_map_gar_dig_2()
  local sim = alife()
  local obj = sim:story_object(84002)
   if obj then
-   level.map_add_object_spot(obj.id, "crlc_big", "возможное место тайника Копателя")
+   level.map_add_object_spot(obj.id, "crlc_big", "map_spot_84002")
+   db.actor:give_info_portion("map_spot_84002")
   end
 end
 function gz_map_gar_dig_2_dell()
@@ -338,13 +351,15 @@ function gz_map_gar_dig_2_dell()
  local obj = sim:story_object(84002)
   if obj then
    level.map_remove_object_spot(obj.id, "crlc_big");
+   db.actor:disable_info_portion("map_spot_84002")
   end
 end
 function gz_map_gar_dig_3()
  local sim = alife()
  local obj = sim:story_object(84003)
   if obj then
-   level.map_add_object_spot(obj.id, "crlc_big", "возможное место тайника Копателя")
+   level.map_add_object_spot(obj.id, "crlc_big", "map_spot_84003")
+   db.actor:give_info_portion("map_spot_84003")
   end
 end
 function gz_map_gar_dig_3_dell()
@@ -352,6 +367,7 @@ function gz_map_gar_dig_3_dell()
  local obj = sim:story_object(84003)
   if obj then
    level.map_remove_object_spot(obj.id, "crlc_big");
+   db.actor:disable_info_portion("map_spot_84003")
   end
 end
 
@@ -359,7 +375,8 @@ function dv_dolg_t1()
  local sim = alife()
  local obj = sim:story_object(12000)
   if obj then
-   level.map_add_object_spot(obj.id, "crlc_big", "Примерное местонахождение тайника Долга")
+   level.map_add_object_spot(obj.id, "crlc_big", "map_spot_12000")
+   db.actor:give_info_portion("map_spot_12000")
   end
 end
 function dv_dolg_t1_dell()
@@ -367,6 +384,7 @@ function dv_dolg_t1_dell()
  local obj = sim:story_object(12000)
   if obj then
    level.map_remove_object_spot(obj.id, "crlc_big");
+   db.actor:disable_info_portion("map_spot_12000")
   end
 end
 
@@ -374,7 +392,8 @@ function dv_dolg_t2()
  local sim = alife()
  local obj = sim:story_object(12001)
   if obj then
-   level.map_add_object_spot(obj.id, "crlc_big", "Примерное местонахождение тайника Долга")
+   level.map_add_object_spot(obj.id, "crlc_big", "map_spot_12001")
+   db.actor:give_info_portion("map_spot_12001")
   end
 end
 function dv_dolg_t2_dell()
@@ -382,6 +401,7 @@ function dv_dolg_t2_dell()
  local obj = sim:story_object(12001)
   if obj then
    level.map_remove_object_spot(obj.id, "crlc_big");
+   db.actor:disable_info_portion("map_spot_12001")
   end
 end
 
@@ -389,7 +409,8 @@ function dv_dolg_t3()
  local sim = alife()
  local obj = sim:story_object(12002)
   if obj then
-   level.map_add_object_spot(obj.id, "crlc_big", "Примерное местонахождение тайника Долга")
+   level.map_add_object_spot(obj.id, "crlc_big", "map_spot_12002")
+   db.actor:give_info_portion("map_spot_12002")
   end
 end
 function dv_dolg_t3_dell()
@@ -397,6 +418,7 @@ function dv_dolg_t3_dell()
  local obj = sim:story_object(12002)
   if obj then
    level.map_remove_object_spot(obj.id, "crlc_big");
+   db.actor:disable_info_portion("map_spot_12002")
   end
 end
 

@@ -118,5 +118,37 @@
     <string id="dv_yar">
       <text>Яр</text>
     </string>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <string id="map_spot_90000"><text>Тайник Охотника</text></string>
+    <string id="map_spot_90111"><text>Тайник Локи</text></string>
+    <string id="map_spot_90002"><text>Тайник Горбатого</text></string>
+    <string id="map_spot_90004"><text>Тайник Отшельника</text></string>
+    <string id="map_spot_90005"><text>Тайник Бормана</text></string>
+    <string id="map_spot_84001"><text>Возможное место тайника Копателя</text></string>
+    <string id="map_spot_84002"><text>Возможное место тайника Копателя</text></string>
+    <string id="map_spot_84003"><text>Ввозможное место тайника Копателя</text></string>
+    <string id="map_spot_12000"><text>Шахта</text></string>
+    <string id="map_spot_12001"><text>Шахта</text></string>
+    <string id="map_spot_12002"><text>Шахта</text></string>
+    
+    
+    
+    
+    
+    
+    
         
 </string_table>
