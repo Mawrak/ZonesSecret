@@ -265,6 +265,14 @@
 			<options_item entry="r2_smapsize" group="mm_opt_video_adv"/>
 		</track_smap>
         
+		
+		<cap_sun_smap x="20" y="0" width="143" height="21">
+			<text font="letterica16" r="215" g="195" b="170">ui_mm_sun_smap</text>
+		</cap_sun_smap>
+		<track_sun_smap x="194" y="0" width="245" height="21" min="0" max="1" step="1" is_integer="1">
+			<options_item entry="r2_sun_smap_quality" group="mm_opt_video_adv"/>
+		</track_sun_smap>
+		
         <cap_grass x="20" y="0" width="143" height="21">
 			<text font="letterica16" r="215" g="195" b="170">ui_mm_grass</text>
 		</cap_grass>
