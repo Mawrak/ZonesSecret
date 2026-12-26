@@ -2,7 +2,7 @@
 #include "common.h"
 #include "lmodel.h"
 #include "shadow.h"
-#define SUN_FARPLANE 180.f
+uniform float4 L_sun_far; // engine-set: far sun cascade distance (r2_sun_far)
 float4 SunShafts (float2 tc , float4 tcJ )
 {	
 float3 P = tex2D(s_position, tc).xyz;
@@ -69,10 +69,8 @@ half s = sunmask(P4)*sample_hw_pcf	(PS, float4(0,0,0,0) );
 #else
 half s = sunmask(P4)*sample_sw	(PS.xy / PS.w, float2(0,0), PS.z);
 #endif
-#ifdef SUN_FARPLANE
-float f	= saturate	(_P.z/SUN_FARPLANE);
+float f	= saturate	(_P.z/L_sun_far.x);
 s	= lerp	(s, 0.333h, f*f);
-#endif
 #ifdef SUN_SHAFTS
 return blend(lerp((Ldynamic_color*light*s)*SS_CONTRAST,ss,light),tc);
 #else
@@ -122,10 +120,8 @@ half s = sunmask(P4)*sample_hw_pcf_far	(PS);
 #else
 half s = sunmask(P4)*sample_sw	(PS.xy / PS.w, float2(1,0), PS.z);
 #endif
-#ifdef SUN_FARPLANE
-float f	= saturate	(_P.z/SUN_FARPLANE);
+float f	= saturate	(_P.z/L_sun_far.x);
 s	= lerp	(s, 0.333h, f*f);
-#endif
 #ifdef SUN_SHAFTS
 return blend(lerp((Ldynamic_color*light*s)*SS_CONTRAST,ss,light),tc);
 #else
