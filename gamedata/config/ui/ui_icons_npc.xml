@@ -1,0 +1,23 @@
+<ui_texture>
+    <file_name>ui\ui_icons_actor_wide</file_name>
+
+    <texture id="npc_icon_without_outfit"			x="0" y="0"   width="200" height="450" />
+    <texture id="npc_icon_novice_outfit" 			x="600" y="0"   width="200" height="450" />
+    <texture id="npc_icon_bandit_outfit" 			x="1000" y="0"   width="200" height="450" />
+	<texture id="npc_icon_bandit_veteran_outfit" 	x="1800" y="0"   width="200" height="450" />
+    <texture id="npc_icon_killer_outfit" 			x="400" y="450" width="200" height="450" />
+    <texture id="npc_icon_monolit_outfit"			x="600" y="900" width="200" height="450" />
+    <texture id="npc_icon_specops_outfit"			x="1000" y="900" width="200" height="450" />
+    <texture id="npc_icon_military_outfit"			x="1200" y="900" width="200" height="450" />
+    <texture id="npc_icon_stalker_outfit"			x="1000" y="450" width="200" height="450" />
+    <texture id="npc_icon_scientific_outfit"		x="0" y="1350" width="200" height="450" />
+    <texture id="npc_icon_exo_outfit"				x="1200" y="1350" width="200" height="450" />
+    <texture id="npc_icon_svoboda_light_outfit" 	x="1800" y="450" width="200" height="450" />
+    <texture id="npc_icon_svoboda_heavy_outfit" 	x="200" y="900" width="200" height="450" />
+    <texture id="npc_icon_dolg_outfit"				x="1400" y="450" width="200" height="450" />
+    <texture id="npc_icon_dolg_scientific_outfit"	x="200" y="1350" width="200" height="450" />
+    <texture id="npc_icon_ecolog_outfit"			x="1600" y="900" width="200" height="450" />
+    <texture id="npc_icon_protection_outfit"		x="1800" y="900" width="200" height="450" />
+    <texture id="npc_icon_soldier_outfit"           x="800" y="900" width="200" height="450" />
+   
+</ui_texture>
