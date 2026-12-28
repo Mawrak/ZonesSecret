@@ -23,7 +23,7 @@ inv_grid_width		= 2
 inv_grid_height		= 3
 inv_grid_x			= 12
 inv_grid_y			= 29
-full_icon_name		= npc_icon_bandit_outfit
+full_icon_name		= npc_icon_bandit_veteran_outfit
 cost				= 3500
 slot				= 6
 full_scale_icon		= 0,11;		= 0,6
@@ -145,3 +145,11 @@ precondition_ban                = no
 cost 	                    	= 200
 additional_inventory_weight 	= 5
 additional_inventory_weight2 	= 5
+
+[bandit_veteran_outfit_healing]:bandit_veteran_outfit	;Лечебный плащ
+$spawn							= "outfit\uniq\bandit_veteran_outfit_healing"
+inv_name						= bandit_veteran_outfit_healing_name
+inv_name_short					= bandit_veteran_outfit_healing_name
+description						= bandit_veteran_outfit_healing_description
+health_restore_speed			= 0.006
+; TODO Уменьшить износ

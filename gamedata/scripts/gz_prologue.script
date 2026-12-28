@@ -916,10 +916,19 @@ function transfer_raciya_details (first_speaker, second_speaker)
 end
 
 function transfer_all_diaryes (first_speaker, second_speaker)
-    dialogs.relocate_item_section(first_speaker, "quest_diary_wounded_digger", "out")
+    dialogs.relocate_item_section(first_speaker, "quest_diary_diggerlagger", "out")
     dialogs.relocate_item_section(first_speaker, "quest_diary_dead_digger1", "out")
 	dialogs.relocate_item_section(first_speaker, "quest_diary_dead_digger2", "out")
 	dialogs.relocate_item_section(first_speaker, "quest_diary_suicide_digger", "out")
+end
+
+function transfer_actor_ds_key_at_car_swamp (first_speaker, second_speaker)
+	dialogs.relocate_item_section(first_speaker, "ds_key_at_car_swamp", "in")
+end
+
+function transfer_actor_bandit_veteran_outfit_healing (first_speaker, second_speaker)
+	dialogs.relocate_item_section(first_speaker, "bandit_veteran_outfit_healing", "in")
+	dialogs.relocate_item_section(first_speaker, "ds_key_at_car_swamp", "out")
 end
 ---------------------------------------------------------------------
 
