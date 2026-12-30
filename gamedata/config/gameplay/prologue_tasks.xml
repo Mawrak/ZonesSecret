@@ -383,23 +383,49 @@
 		<objective>
 			<text>Узнать о судьбе диггеров</text>
 			<icon>ui_icons_storyline_city_maps</icon>
-                        <article>diggers_diarys</article>
+            <article>diggers_diarys</article>
 			<infoportion_complete>all_diaryes_transfer</infoportion_complete>
 			<function_fail>gz_prologue.is_actor_enemy_ds_neutlager</function_fail>
 		</objective>
 		<objective>
-			<text>Спуститься в заброшенный коллектор</text>
-			<map_location_type hint="Вход в коллектор">green_location</map_location_type>
-			<object_story_id>ds_collector_enter_metka</object_story_id>
-			<infoportion_complete>ds_lost_diggers_find_gas</infoportion_complete>
+			<text>Осмотреть лагерь диггеров</text>
+			<map_location_type hint="Лагерь Диггеров">crlc_big</map_location_type>
+			<object_story_id>ds_diggerlager</object_story_id>
+			<infoportion_complete>quest_diary_diggerlagger_have</infoportion_complete>
 		</objective>
 		<objective>
-			<text>Найти трёх диггеров в коллекторе</text>
+			<text>Найти всех диггеров</text>
 		<function_complete>gz_prologue.find_all_diaryes_have</function_complete>
 		</objective>
 		<objective>
-			<text>Получить награду у Угрюмого</text>
+			<text>Сообщить о полученной информацие Угрюмому</text>
 			<infoportion_complete>all_diaryes_transfer</infoportion_complete>
+		</objective>
+	</game_task>
+	
+<!---------------------------------------------------------------------------------------------------------------->	
+<!-------------------------------- - Квест на пригон машины -  -------------------------->		
+<game_task id="ds_reckless_driver">
+	<title>Лихач</title>
+	<description>ds_reckless_driver</description>
+		<objective>
+			<text>Лихач</text>
+			<icon>ui_icons_storyline_city_maps</icon>
+            <article>ds_reckless_driver</article>
+			<infoportion_complete>meh_car_return_complete</infoportion_complete>
+			<function_fail>gz_prologue.is_actor_enemy_ds_neutlager</function_fail>
+		</objective>
+		<objective>
+			<text>Пригнать машину к лагерю сталкеров</text>
+			<map_location_type hint="Машина">green_location</map_location_type>
+			<object_story_id>ds_car_in_swamp_metka</object_story_id>
+			<infoportion_complete>ds_car_in_neutlager_zone</infoportion_complete>
+		</objective>
+		<objective>
+			<text>Поговорить с механиком</text>
+			<map_location_type hint="Механик">green_location</map_location_type>
+			<object_story_id>ds_neutlager_mehanic</object_story_id>
+		<infoportion_complete>meh_car_return_complete</infoportion_complete>
 		</objective>
 	</game_task>
 
