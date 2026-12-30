@@ -1,0 +1,51 @@
+function launch()
+	local hud = gz_lc_no_work(get_hud()) -- указываем на class "gz_lc_no_work" (CUIScriptWnd)
+	level.start_stop_menu(hud, true) -- открываем меню
+end
+
+class "gz_lc_no_work" (CUIScriptWnd)
+
+function gz_lc_no_work:__init(owner) super()
+	self.owner = owner
+	self:InitControls()
+	self:InitCallBacks()
+end
+
+function gz_lc_no_work:__finalize() end
+
+function gz_lc_no_work:InitControls()
+	self:Init(0, 0, 1024, 768)
+
+	local xml = CScriptXmlInit()
+	xml:ParseFile("gz_lc_no_work.xml")
+
+	xml:InitStatic("msg_box", self)
+	self:Register(xml:Init3tButton("caption", self), "caption")
+	self:Register(xml:Init3tButton("btn_quit", self), "btn_quit")
+end
+
+function gz_lc_no_work:InitCallBacks()
+	self:AddCallback("btn_quit", ui_events.BUTTON_CLICKED, self.on_quit, self) -- кнопка идет на выход
+end
+
+function gz_lc_no_work:OnKeyboard(dik, keyboard_action) -- закрытие окна по клавише Esc
+	CUIScriptWnd.OnKeyboard(self, dik, keyboard_action)
+	if keyboard_action == ui_events.WINDOW_KEY_PRESSED then
+		if dik == DIK_keys.DIK_ESCAPE then
+			self:on_quit()
+		end
+	end
+	return true
+end
+
+function gz_lc_no_work:check_game() -- проверка запущена ли игра
+	local check = false
+	if level.present() and (db.actor ~= nil) and db.actor:alive() then
+		check = true
+	end
+	return check
+end
+
+function gz_lc_no_work:on_quit() -- кнопка выхода
+	self:GetHolder():start_stop_menu(self, true)
+end

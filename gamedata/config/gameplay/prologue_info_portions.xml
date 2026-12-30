@@ -842,9 +842,10 @@
 	<info_portion id="diary_suicide_digger_have"></info_portion>
 	<info_portion id="suiddigger_kill_youself"></info_portion>
 	<info_portion id="ds_suiddigger_dead"></info_portion>
-	<info_portion id="quest_diary_wounded_digger_have">
-		<article>storyline_soz_ugr_info</article>
+	<info_portion id="quest_diary_diggerlagger_have">
+		<article>storyline_soz_diggers_diary_info</article>
 		<action>gz_prologue.diary_tip</action>
+		<action>xr_effects.add_collector_spot</action>
 	</info_portion>
 	<info_portion id="quest_diary_dead_digger1_have">
 		<article>storyline_soz_syt_info</article>
@@ -863,6 +864,12 @@
 		<article>storyline_soz_cave_info</article>
 		<action>gz_prologue.diary_tip</action>
 	</info_portion>
+	<info_portion id="ds_car_in_neutlager_zone"></info_portion>
+	<info_portion id="meh_about_car_in_swamp_start">
+	<task>ds_reckless_driver</task>
+	</info_portion>
+	<info_portion id="meh_about_car_in_swamp_otkaz"></info_portion>
+	<info_portion id="meh_car_return_complete"></info_portion>
 	<!-- -Янтарь - -->
 	<info_portion id="yan_controller_spawn"></info_portion>
 	<!-- -Капище - -->

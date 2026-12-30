@@ -3577,3 +3577,16 @@ function spawn_instrument_fix()
 end
 
 
+--Новое
+
+function add_collector_spot()
+    local sim = alife()
+    local obj = sim and sim:story_object(10911)
+    if obj and level.map_has_object_spot(obj.id, "level_changer") == 0 then
+        level.map_add_object_spot(obj.id, "level_changer", "ToDarkScape_Collector")
+    end
+end
+
+function lc_not_way()
+	gz_lc_no_work.launch()
+end

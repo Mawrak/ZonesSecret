@@ -1,0 +1,11 @@
+[logic]
+active = sr_idle
+
+[sr_idle]
+on_actor_dist_le_nvis = 3|%=lc_not_way% sr_idle1
+on_info = {+quest_diary_diggerlagger_have} sr_idle2
+
+[sr_idle1]
+on_info = %=teleport_actor(ds_near_collecor_start_level:ds_near_collecor_start_level)% sr_idle
+
+[sr_idle2]

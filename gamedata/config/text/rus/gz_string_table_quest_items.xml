@@ -366,11 +366,11 @@
 <string id="gz_storyline_gar_dynamite_description">
 		<text>(Предмет для задания!)\n Ящик с динамитом, может пригодиться для подрыва стен или укреплений.</text>
 </string>
-<string id="gz_quest_diary_wounded_digger_name">
-		<text>Дневник Угрюмого</text>
+<string id="quest_diary_wounded_digger_name">
+		<text>Дневник</text>
 </string>
-<string id="gz_quest_diary_wounded_digger_description">
-		<text>Дневник диггера по кличке Угрюмый.</text>
+<string id="quest_diary_wounded_digger_description">
+		<text>Дневник пропавших сталкеров.</text>
 </string>
 <string id="gz_quest_diary_dead_digger1_name">
 		<text>ПДА Сутулого</text>
@@ -539,5 +539,17 @@
 </string>
 <string id="gz_quest_raciya_desc">
 		<text>Рация (сокращение от радиостанция) - портативный или мобильный приёмопередатчик, предназначенный для оперативной связи.</text>
+</string>
+<string id="ds_diggerlager_zombie_pda_for_seif_name">
+		<text>ПДА неизвестного</text>
+</string>
+<string id="ds_diggerlager_zombie_pda_for_seif_description">
+		<text>ПДА, по всей видимости которым начали пользоваться невадно. Внутри очень мало запесей, среди которых есть код от сейфа - 1991.</text>
+</string>
+<string id="ds_key_at_car_swamp_name">
+		<text>Ключ от старого автомобиля</text>
+</string>
+<string id="ds_key_at_car_swamp_description">
+		<text>Старый автомобильный ключ, который когда-то забрали у погибшего владельца машины. Несмотря на годы, выглядит вполне исправным. Возможно, именно с его помощью удастся завести автомобиль, оставленный в болотах.</text>
 </string>
 </string_table>

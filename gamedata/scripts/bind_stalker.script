@@ -632,6 +632,20 @@ function add_lchanger_location()
 			level.map_add_object_spot(obj.id, "level_changer", "ToDarkValley")
 		end
 		
+	if has_alife_info("quest_diary_diggerlagger_have") then
+		local obj = sim:story_object(10911)
+		if obj then
+			level.map_add_object_spot(obj.id, "level_changer", "ToDarkScape_Collector")
+		end
+	end
+		
+		-- Darkscape collector
+		
+		local obj = sim:story_object(10912)
+		if obj then
+			level.map_add_object_spot(obj.id, "level_changer", "ToDarkHollow")
+		end
+		
 		-- DarkValley
 		local obj = sim:story_object(11613)
 		if obj then
@@ -773,3 +787,4 @@ function add_lchanger_location()
 
 	end
 end
+
