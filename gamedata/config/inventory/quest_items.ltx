@@ -1028,10 +1028,10 @@ inv_grid_y			= 18
 cost				= 2500
 
 ; „невник раненого диггера
-[quest_diary_wounded_digger]:identity_immunities
+[quest_diary_diggerlagger]:identity_immunities
 GroupControlSection	= spawn_group
 discovery_dependency = 
-$spawn 				= "devices\soz_quest_items\quest_diary_wounded_digger"
+$spawn 				= "devices\soz_quest_items\quest_diary_diggerlagger"
 ;$prefetch 			= 32
 class				= II_ATTCH
 cform				= skeleton
@@ -1039,10 +1039,9 @@ visual				= equipments\item_book_02.ogf
 radius				= 1
 ;script_binding		= stalker.object_init
 quest_item			= true
-document_info 		= quest_diary_wounded_digger_have
-description         = gz_quest_diary_wounded_digger_description
-inv_name			= gz_quest_diary_wounded_digger_name
-inv_name_short		= gz_quest_diary_wounded_digger_name
+description         = quest_diary_wounded_digger_description
+inv_name			= quest_diary_wounded_digger_name
+inv_name_short		= quest_diary_wounded_digger_name
 inv_weight			= 0
 inv_grid_width		= 2
 inv_grid_height		= 1
@@ -2100,3 +2099,45 @@ inv_grid_y			= 38
 quest_item			= true
 cost				= 0
 can_trade			= false
+
+[ds_diggerlager_zombie_pda_for_seif]:identity_immunities
+GroupControlSection	= spawn_group
+discovery_dependency = 
+$spawn 				= "devices\soz_quest_items\ds_diggerlager_zombie_pda_for_seif"
+;$prefetch 			= 32
+class				= II_ATTCH
+cform				= skeleton
+visual				= equipments\item_pda.ogf
+radius				= 1
+;script_binding		= stalker.object_init
+quest_item			= false
+description         = ds_diggerlager_zombie_pda_for_seif_description
+inv_name			= ds_diggerlager_zombie_pda_for_seif_name
+inv_name_short		= ds_diggerlager_zombie_pda_for_seif_name
+inv_weight			= 0
+inv_grid_width		= 2
+inv_grid_height		= 1
+inv_grid_x			= 6
+inv_grid_y			= 13
+cost				= 0
+
+[ds_key_at_car_swamp]:identity_immunities
+GroupControlSection	= spawn_group
+discovery_dependency = 
+$spawn 				= "devices\soz_quest_items\ds_key_at_car_swamp"
+;$prefetch 			= 32
+class				= II_ATTCH
+cform				= skeleton
+visual				= equipments\key.ogf
+radius				= 1
+;script_binding		= stalker.object_init
+quest_item			= true
+description         = ds_key_at_car_swamp_description
+inv_name			= ds_key_at_car_swamp_name
+inv_name_short		= ds_key_at_car_swamp_name
+inv_weight			= 0
+inv_grid_width		= 1
+inv_grid_height		= 1
+inv_grid_x			= 11
+inv_grid_y			= 22
+cost				= 0

@@ -71,12 +71,6 @@
   <has_info>dialog_ds_quest_doc_medkit_case_alt</has_info>
   <init_func>dialogs_new_system.ds_doc_medkit_case_2</init_func>           
  </dialog>	
-
- 
- <dialog id="dialog_meh">
-  <dont_has_info>dialog_meh</dont_has_info>
-  <init_func>dialogs_new_system.ds_dialog_meh</init_func>
- </dialog>	
 	    	
  <dialog id="dialog_about_dv">
   <dont_has_info>dialog_about_dv_done</dont_has_info>
@@ -228,18 +222,6 @@
   <init_func>dialogs_new_system.ds_neut_trader_about_rac</init_func>       
  </dialog>
  
- <dialog id="dialog_wounded_digger_1">
-  <dont_has_info>ds_lost_diggers_start</dont_has_info>
-  <dont_has_info>ds_ugr_diggers_otkaz</dont_has_info>
-  <init_func>dialogs_new_system.ds_wounded_digger_1</init_func>       
- </dialog>
- 
- <dialog id="dialog_wounded_digger_2">
-  <has_info>ds_lost_diggers_start</has_info>
-  <has_info>find_all_diaryes_have</has_info>
-  <dont_has_info>all_diaryes_transfer</dont_has_info>
-  <init_func>dialogs_new_system.ds_wounded_digger_2</init_func>       		
- </dialog>
 	
  <dialog id="dialog_ds_neut_mehanik_about_rac">
   <dont_has_info>ds_neut_mehanik_dialog_rac_done</dont_has_info>
@@ -362,5 +344,259 @@
   <dont_has_info>ds_stalker_save_thanks</dont_has_info>
   <init_func>dialogs_new_system.ds_kamaz_stalker_meet_1</init_func>			
  </dialog>
+	
+	
+	<!-- Выдача задания -->
+<dialog id="dialog_wounded_digger_1">
+  <dont_has_info>ds_lost_diggers_start</dont_has_info>
+  <dont_has_info>ds_ugr_diggers_otkaz</dont_has_info>
+  <phrase_list>
+    <phrase id="0">
+      <text>dialog_wounded_digger_1_1</text>
+      <next>1</next>
+      <next>11</next>
+    </phrase>
+    <phrase id="1">
+      <text>dialog_wounded_digger_1_3</text>
+      <next>2</next>
+    </phrase>
+    <phrase id="11">
+      <text>dialog_wounded_digger_1_9</text>
+      <give_info>ds_ugr_diggers_otkaz</give_info>
+    </phrase>
+    <phrase id="2">
+      <text>dialog_wounded_digger_1_4</text>
+      <next>3</next>
+      <next>31</next>
+    </phrase>
+    <phrase id="3">
+      <text>dialog_wounded_digger_1_5</text>
+      <give_info>ds_lost_diggers_start</give_info>
+    </phrase>
+    <phrase id="31">
+      <text>dialog_wounded_digger_1_9</text>
+      <give_info>ds_ugr_diggers_otkaz</give_info>
+    </phrase>
+  </phrase_list>
+</dialog>
+
+<!-- Сдача дневников -->
+<dialog id="dialog_wounded_digger_2">
+  <has_info>ds_lost_diggers_start</has_info>
+  <has_info>find_all_diaryes_have</has_info>
+  <dont_has_info>all_diaryes_transfer</dont_has_info>
+  <phrase_list>
+    <phrase id="0">
+      <text>dialog_wounded_digger_1_6</text>
+      <next>1</next>
+    </phrase>
+    <phrase id="1">
+      <text>dialog_wounded_digger_1_7</text>
+      <give_info>all_diaryes_transfer</give_info>
+      <next>2</next>
+    </phrase>
+    <phrase id="2">
+      <text>dialog_wounded_digger_1_8</text>
+    </phrase>
+  </phrase_list>
+</dialog>
+	
+	
+<!-- Диалог о машине в болоте -->
+<dialog id="dialog_meh_about_car_in_swamp">
+    <dont_has_info>meh_about_car_in_swamp_start</dont_has_info>
+    <dont_has_info>meh_about_car_in_swamp_otkaz</dont_has_info>
+    <phrase_list>
+
+        <!-- Знакомство с механиком -->
+        <phrase id="0">
+            <text>dialog_meh_about_car_in_swamp_01</text>
+            <next>1</next>
+        </phrase>
+        <phrase id="1">
+            <text>dialog_meh_about_car_in_swamp_02</text>
+            <next>2</next>
+        </phrase>
+        <phrase id="2">
+            <text>dialog_meh_about_car_in_swamp_03</text>
+            <next>3</next>
+        </phrase>
+        <phrase id="3">
+            <text>dialog_meh_about_car_in_swamp_04</text>
+            <next>4</next>
+        </phrase>
+        <phrase id="4">
+            <text>dialog_meh_about_car_in_swamp_05</text>
+            <next>5</next>
+        </phrase>
+        <phrase id="5">
+            <text>dialog_meh_about_car_in_swamp_06</text>
+            <next>6</next>
+        </phrase>
+        <phrase id="6">
+            <text>dialog_meh_about_car_in_swamp_07</text>
+            <next>7</next>
+        </phrase>
+        <phrase id="7">
+            <text>dialog_meh_about_car_in_swamp_08</text>
+            <next>8</next>
+        </phrase>
+
+        <!-- История о погибшем водителе -->
+        <phrase id="8">
+            <text>dialog_meh_about_car_in_swamp_09</text>
+            <next>9</next>
+        </phrase>
+        <phrase id="9">
+            <text>dialog_meh_about_car_in_swamp_10</text>
+            <next>10</next>
+        </phrase>
+        <phrase id="10">
+            <text>dialog_meh_about_car_in_swamp_11</text>
+            <next>11</next>
+        </phrase>
+        <phrase id="11">
+            <text>dialog_meh_about_car_in_swamp_12</text>
+            <next>12</next>
+        </phrase>
+        <phrase id="12">
+            <text>dialog_meh_about_car_in_swamp_13</text>
+            <next>13</next>
+        </phrase>
+        <phrase id="13">
+            <text>dialog_meh_about_car_in_swamp_14</text>
+            <next>14</next>
+            <next>151</next>
+        </phrase>
+
+        <!-- Отказ от задания -->
+        <phrase id="151">
+            <text>dialog_meh_about_car_in_swamp_23</text>
+            <give_info>meh_about_car_in_swamp_otkaz</give_info>
+        </phrase>
+
+        <!-- Согласие: предложение пригнать машину -->
+        <phrase id="14">
+            <text>dialog_meh_about_car_in_swamp_15</text>
+            <next>15</next>
+        </phrase>
+        <phrase id="15">
+            <text>dialog_meh_about_car_in_swamp_16</text>
+            <next>16</next>
+        </phrase>
+        <phrase id="16">
+            <text>dialog_meh_about_car_in_swamp_17</text>
+            <next>17</next>
+        </phrase>
+        <phrase id="17">
+            <text>dialog_meh_about_car_in_swamp_18</text>
+            <next>18</next>
+        </phrase>
+        <phrase id="18">
+            <text>dialog_meh_about_car_in_swamp_19</text>
+            <next>19</next>
+        </phrase>
+        <phrase id="19">
+            <text>dialog_meh_about_car_in_swamp_20</text>
+            <next>20</next>
+        </phrase>
+        <phrase id="20">
+            <text>dialog_meh_about_car_in_swamp_21</text>
+            <next>21</next>
+        </phrase>
+        <phrase id="21">
+            <text>dialog_meh_about_car_in_swamp_22</text>
+            <next>22</next>
+        </phrase>
+        <phrase id="22">
+            <text>dialog_meh_about_car_in_swamp_22</text>
+            <give_info>meh_about_car_in_swamp_start</give_info>
+            <action>gz_prologue.transfer_actor_ds_key_at_car_swamp</action>
+        </phrase>
+
+    </phrase_list>
+</dialog>
+
+<!-- Возвращение машины механику -->
+<dialog id="dialog_meh_car_return">
+	<has_info>ds_car_in_neutlager_zone</has_info>
+    <dont_has_info>meh_car_return_complete</dont_has_info>
+    <phrase_list>
+
+        <!-- Возвращение машины -->
+        <phrase id="0">
+            <text>dialog_meh_car_return_01</text>
+            <next>1</next>
+        </phrase>
+        <phrase id="1">
+            <text>dialog_meh_car_return_02</text>
+            <next>2</next>
+        </phrase>
+        <phrase id="2">
+            <text>dialog_meh_car_return_03</text>
+            <next>3</next>
+        </phrase>
+        <phrase id="3">
+            <text>dialog_meh_car_return_04</text>
+            <next>4</next>
+        </phrase>
+
+        <!-- Награда -->
+        <phrase id="4">
+            <text>dialog_meh_car_return_05</text>
+            <next>5</next>
+        </phrase>
+        <phrase id="5">
+            <text>dialog_meh_car_return_06</text>
+            <next>6</next>
+        </phrase>
+        <phrase id="6">
+            <text>dialog_meh_car_return_07</text>
+            <next>7</next>
+        </phrase>
+        <phrase id="7">
+            <text>dialog_meh_car_return_08</text>
+            <next>8</next>
+        </phrase>
+
+        <!-- История Болотного Доктора -->
+        <phrase id="8">
+            <text>dialog_meh_car_return_09</text>
+            <next>9</next>
+        </phrase>
+        <phrase id="9">
+            <text>dialog_meh_car_return_10</text>
+            <next>10</next>
+        </phrase>
+        <phrase id="10">
+            <text>dialog_meh_car_return_11</text>
+            <next>11</next>
+        </phrase>
+        <phrase id="11">
+            <text>dialog_meh_car_return_12</text>
+            <next>12</next>
+        </phrase>
+
+        <!-- Разговор о местонахождении Доктора -->
+        <phrase id="12">
+            <text>dialog_meh_car_return_13</text>
+            <next>13</next>
+        </phrase>
+        <phrase id="13">
+            <text>dialog_meh_car_return_14</text>
+            <next>14</next>
+        </phrase>
+        <phrase id="14">
+            <text>dialog_meh_car_return_15</text>
+            <next>15</next>
+        </phrase>
+        <phrase id="15">
+            <text>dialog_meh_car_return_16</text>
+            <give_info>meh_car_return_complete</give_info>
+			<action>gz_prologue.transfer_actor_bandit_veteran_outfit_healing</action>
+        </phrase>
+
+    </phrase_list>
+</dialog>
 	
 </game_dialogs>
