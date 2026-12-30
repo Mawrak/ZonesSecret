@@ -634,8 +634,7 @@
              <actor_dialog>dialog_ds_neut_mehanik_about_rac</actor_dialog>
              <actor_dialog>tm_ds_neutlager_mehanic_dialog</actor_dialog>
              <actor_dialog>tm_ds_neutlager_mehanic_reward</actor_dialog>
-             <actor_dialog>dialog_meh_about_car_in_swamp</actor_dialog>
-			 <actor_dialog>dialog_meh_car_return</actor_dialog>
+             <actor_dialog>dialog_meh</actor_dialog>
              <actor_dialog>dialog_gz_hacker</actor_dialog>
 		
 #include "gameplay\character_dialogs.xml"
@@ -782,9 +781,6 @@
 #include "gameplay\character_food.xml" \n
 #include "gameplay\character_drugs.xml"
 		</supplies>
-
-     <start_dialog>dialog_wounded_digger_1</start_dialog>
-	 <actor_dialog>dialog_wounded_digger_2</actor_dialog>
 
 #include "gameplay\character_criticals_4.xml"
 #include "gameplay\character_dialogs.xml"
@@ -1589,111 +1585,6 @@
 	</specific_character>
 
 
-	<specific_character id="ds_diggerlager_zombied_default1" team_default = "1">
-		<name>GENERATE_NAME_stalker</name>
-		<icon>ui_npc_u_stalker_zombie2</icon>
-		<map_icon x="7" y="0"></map_icon>
-		<bio>sim_zombied_veteran_bio</bio>
-
-		<class>ds_diggerlager_zombied_default1</class>
-		<community>zombied</community> <terrain_sect>stalker_zombied_terrain</terrain_sect>
-
-		<rank>80</rank>
-		<reputation>20</reputation>
-
-		<visual>actors\stalker_zombi\stalker_zombie1</visual>
-		<snd_config>characters_voice\human_02\zombied\</snd_config>
-		<crouch_type>0</crouch_type>
-		<supplies>
-			[spawn] \n
-			wpn_pm \n
-			ammo_9x18_fmj \n
-			device_torch \n
-		</supplies>
-
-#include "gameplay\character_criticals_1.xml"
-#include "gameplay\character_dialogs.xml"
-	</specific_character>
-
-
-	<specific_character id="ds_diggerlager_zombied_default2" team_default = "1">
-		<name>GENERATE_NAME_stalker</name>
-		<icon>ui_npc_u_stalker_zombie2</icon>
-		<map_icon x="7" y="0"></map_icon>
-		<bio>sim_zombied_veteran_bio</bio>
-
-		<class>ds_diggerlager_zombied_default2</class>
-		<community>zombied</community> <terrain_sect>stalker_zombied_terrain</terrain_sect>
-
-		<rank>110</rank>
-		<reputation>20</reputation>
-
-		<visual>actors\stalker_zombi\stalker_zombie3</visual>
-		<snd_config>characters_voice\human_02\zombied\</snd_config>
-		<crouch_type>0</crouch_type>
-		<supplies>
-			[spawn] \n
-			wpn_toz34 \n
-			ammo_12x70_buck \n
-			device_torch \n
-		</supplies>
-
-#include "gameplay\character_criticals_1.xml"
-#include "gameplay\character_dialogs.xml"
-	</specific_character>
-
-	<specific_character id="ds_diggerlager_zombied_default3" team_default = "1">
-		<name>GENERATE_NAME_stalker</name>
-		<icon>ui_npc_u_stalker_zombie2</icon>
-		<map_icon x="7" y="0"></map_icon>
-		<bio>sim_zombied_veteran_bio</bio>
-
-		<class>ds_diggerlager_zombied_default3</class>
-		<community>zombied</community> <terrain_sect>stalker_zombied_terrain</terrain_sect>
-
-		<rank>90</rank>
-		<reputation>20</reputation>
-
-		<visual>actors\stalker_zombi\stalker_zombie1</visual>
-		<snd_config>characters_voice\human_02\zombied\</snd_config>
-		<crouch_type>0</crouch_type>
-		<supplies>
-			[spawn] \n
-			wpn_fort \n
-			ammo_9x18_fmj \n
-			device_torch \n
-		</supplies>
-
-#include "gameplay\character_criticals_1.xml"
-#include "gameplay\character_dialogs.xml"
-	</specific_character>
-
-	<specific_character id="ds_diggerlager_zombied_default4" team_default = "1">
-		<name>GENERATE_NAME_stalker</name>
-		<icon>ui_npc_u_stalker_zombie2</icon>
-		<map_icon x="7" y="0"></map_icon>
-		<bio>sim_zombied_veteran_bio</bio>
-
-		<class>ds_diggerlager_zombied_default4</class>
-		<community>zombied</community> <terrain_sect>stalker_zombied_terrain</terrain_sect>
-
-		<rank>140</rank>
-		<reputation>20</reputation>
-
-		<visual>actors\stalker_zombi\stalker_zombie3</visual>
-		<snd_config>characters_voice\human_02\zombied\</snd_config>
-		<crouch_type>0</crouch_type>
-		<supplies>
-			[spawn] \n
-			wpn_ak74u \n
-			ammo_5.45x39_fmj \n
-			device_torch \n
-			ds_diggerlager_zombie_pda_for_seif
-		</supplies>
-
-#include "gameplay\character_criticals_1.xml"
-#include "gameplay\character_dialogs.xml"
-	</specific_character>
 	
 <!--------------------------------------- - END - S.T.A.L.K.E.R Prologue - END - ----------------------------------------------------->
 

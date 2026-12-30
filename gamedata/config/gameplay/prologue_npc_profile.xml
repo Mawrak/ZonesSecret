@@ -1067,24 +1067,6 @@
  <character id="dv_black_diger">
 		<class>dv_black_diger</class>
 	</character>
-	
-  <character id="ds_diggerlager_zombied_default1">
-		<class>ds_diggerlager_zombied_default1</class>
-	</character>
-	
-  <character id="ds_diggerlager_zombied_default2">
-		<class>ds_diggerlager_zombied_default2</class>
-	</character>
-	
-  <character id="ds_diggerlager_zombied_default3">
-		<class>ds_diggerlager_zombied_default3</class>
-	</character>
-	
-  <character id="ds_diggerlager_zombied_default4">
-		<class>ds_diggerlager_zombied_default4</class>
-	</character>
-	
-	
 
 
  <character id="und_fantom">

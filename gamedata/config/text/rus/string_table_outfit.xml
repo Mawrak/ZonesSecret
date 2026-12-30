@@ -243,10 +243,4 @@
 	<string id="freedom_scientific_outfit_name">
 		<text>Научный Свобода</text>
 	</string>
-	<string id="bandit_veteran_outfit_healing_name">
-		<text>Лечебный плащ</text>
-	</string>
-	<string id="bandit_veteran_outfit_healing_description">
-		<text>С виду обычный старый плащ, но ткань его пропитана чем-то необычным. При ношении постепенно восстанавливает здоровье владельца. Откуда у этой вещи такие свойства — остаётся загадкой. Говорят, плащ когда-то принадлежал самому Болотному Доктору.</text>
-	</string>
 </string_table>
