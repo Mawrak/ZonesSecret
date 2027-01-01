@@ -2,6 +2,7 @@
 GroupControlSection	= spawn_group
 discovery_dependency = 
 $spawn 			= "outfit\killer_outfit"
+atlas = ui\ui_icons_actor_wide
 ;$prefetch 		= 32
 class			= E_STLK
 cform           = skeleton
@@ -17,15 +18,12 @@ inv_weight			= 5.0
 slot				= 6
 inv_grid_width		= 2
 inv_grid_height		= 3
-inv_grid_x			= 4
-inv_grid_y			= 15
+inv_grid_x			= 44
+inv_grid_y			= 8
 full_icon_name		= npc_icon_killer_outfit
-artefact_count = 2
-texture_arm = act_arm_bandit
 
 cost				= 6000
 full_scale_icon		= 4,11			;иконка сталкера в костюме в полный рост
-
 immunities_sect			= sect_killer_outfit_immunities
 
 ; LOW RESISTANCE
@@ -55,8 +53,8 @@ fire_wound_immunity			= 0.012
 [killer_outfit_green]:killer_outfit
 visual          = equipments\stalker_killer_suit_green
 actor_visual	= actors\hero\stalker_killer_green.ogf
+full_icon_name		= npc_icon_killer_outfit_green
 inv_grid_width		= 2
 inv_grid_height		= 3
-inv_grid_x			= 20
-inv_grid_y			= 13
-texture_arm = act_arm_military
+inv_grid_x			= 46
+inv_grid_y			= 8

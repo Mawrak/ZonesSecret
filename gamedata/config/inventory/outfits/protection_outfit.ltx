@@ -2,6 +2,7 @@
 GroupControlSection	= spawn_group
 discovery_dependency = 
 $spawn 			= "outfit\protection_outfit"
+atlas = ui\ui_icons_actor_wide
 $prefetch 		= 32
 class			= E_STLK
 cform           = skeleton
@@ -17,17 +18,10 @@ inv_weight			= 7.0
 slot				= 6
 inv_grid_width		= 2
 inv_grid_height		= 3
-inv_grid_x			= 14
-inv_grid_y			= 16
+inv_grid_x			= 46
+inv_grid_y			= 11
 full_icon_name		= npc_icon_protection_outfit
-;;;nightvision_sect	= effector_nightvision_good
-
-texture_arm = act_arm_ecol_z
-
-cost				= 24000
-full_scale_icon		= 12,6			;иконка сталкера в костюме в полный рост
-artefact_count = 2
-immunities_sect			= sect_protection_outfit_immunities
+nightvision_sect = pnv_instal_good
 
 ; HIGH RESISTANCE
 burn_protection 				= 0.9
@@ -40,8 +34,11 @@ chemical_burn_protection 		= 0.9
 explosion_protection 			= 0.6
 fire_wound_protection  			= 0.40
 
-bones_koeff_protection = kombez_kupol_damage
+cost				= 24000
+full_scale_icon		= 12,6			;иконка сталкера в костюме в полный рост
+immunities_sect			= sect_protection_outfit_immunities
 
+bones_koeff_protection = kombez_kupol_damage
 
 [sect_protection_outfit_immunities]
 burn_immunity				= 0.005			;коэффициенты иммунитета самого костюма
